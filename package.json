@@ -1,0 +1,27 @@
+{
+  "name": "file-integrity-verification",
+  "version": "1.0.0",
+  "description": "Cross-platform File Integrity Monitoring (FIM) CLI toolkit with SHA-256/SHA-512 baseline generation, verification, watching, and audit reporting.",
+  "main": "src/verifier.js",
+  "bin": {
+    "fim": "bin/fim.js"
+  },
+  "scripts": {
+    "init-baseline": "node bin/fim.js init FIM_Lab -o baseline.portable.json",
+    "verify": "node bin/fim.js verify FIM_Lab -b FIM_Lab/baseline.csv",
+    "test": "node --test tests/fim.test.js"
+  },
+  "keywords": [
+    "file-integrity",
+    "fim",
+    "sha256",
+    "security",
+    "cybersecurity",
+    "baseline",
+    "cli"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
